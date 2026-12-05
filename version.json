@@ -1,0 +1,16 @@
+{
+  "version": "1.8.0",
+  "date": "2026-12-06",
+  "title": "Tự động cập nhật",
+  "notes": [
+    "Mới: ⬆ Tự động cập nhật: app tự kiểm tra bản mới, tải ngầm và cài khi bạn mở lại app (hoặc bấm “Khởi động lại & cập nhật” ở thanh bên). Dữ liệu, key và project giữ nguyên.",
+    "Mới: Bản cập nhật có chữ ký số của nhà phát hành — app từ chối file không đúng chữ ký hoặc bị sửa. Tắt / bật và kiểm tra bản mới trong Cài đặt → Cập nhật.",
+    "Mới: Gói cập nhật nhẹ (~35 MB, không tải lại FFmpeg); bản cài đầy đủ ở github.com/HeriSoft/CStudio."
+  ],
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.8.0/KarenCreatorStudio-1.8.0-update.zip",
+  "mirrors": [],
+  "sha256": "2343aab5897d3858d2a4e963949403b305da1b06df079255384ccc22ba39f1a0",
+  "size": 47797982,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.8.0/KarenCreatorStudio-1.8.0.zip",
+  "sig": "A9YJxTpki8ySR9nFTY8H_7H2BWH5ej9-0jSIBOO5T__SN8Sv__mIGS3jHkxoNNPL7q7O4MQvqkJuB3W-cfwHBA"
+}
