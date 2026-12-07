@@ -1,16 +1,21 @@
 {
-  "version": "1.8.0",
-  "date": "2026-12-06",
-  "title": "Tự động cập nhật",
+  "version": "1.9.0",
+  "date": "2026-12-07",
+  "title": "Karen AI, Bác sĩ video cũ, Phụ đề & lồng tiếng đa ngôn ngữ",
   "notes": [
-    "Mới: ⬆ Tự động cập nhật: app tự kiểm tra bản mới, tải ngầm và cài khi bạn mở lại app (hoặc bấm “Khởi động lại & cập nhật” ở thanh bên). Dữ liệu, key và project giữ nguyên.",
-    "Mới: Bản cập nhật có chữ ký số của nhà phát hành — app từ chối file không đúng chữ ký hoặc bị sửa. Tắt / bật và kiểm tra bản mới trong Cài đặt → Cập nhật.",
-    "Mới: Gói cập nhật nhẹ (~35 MB, không tải lại FFmpeg); bản cài đầy đủ ở github.com/HeriSoft/CStudio."
+    "Mới: 🌍 Đa ngôn ngữ: app nhận dạng lời nói trong video (qua Voice Studio), AI dịch sang Việt / Anh / Nhật / Hàn / Trung và xuất phụ đề .srt cho từng ngôn ngữ. Bản Free: 1 ngôn ngữ mỗi lần.",
+    "Mới: 🎙 Lồng tiếng (Pro): Voice Studio đọc lời dịch đúng mốc thời gian từng câu, trộn với tiếng gốc vặn nhỏ → video mới + file giọng .m4a để thêm bản âm thanh trên YouTube. Tiếng nước ngoài nên dùng giọng clone.",
+    "Mới: Tải phụ đề vào video đã đăng và dịch tiêu đề + mô tả cho người xem nước ngoài (Pro).",
+    "Mới: 🩺 Bác sĩ video cũ: khám các video đã đăng (lượt xem, thời gian xem, CTR, chỗ người xem bỏ đi, SEO) và chấm điểm; bản Pro có AI chẩn đoán từng video và đề xuất tiêu đề / mô tả / tags mới, áp dụng thẳng lên YouTube.",
+    "Mới: Sửa hàng loạt (Pro): tìm & thay trong mô tả, thêm/bớt tag, thêm chữ vào tiêu đề cho nhiều video cùng lúc — có xem trước và hoàn tác.",
+    "Mới: ✨ Karen AI (Pro): bản Pro dùng được các tính năng AI viết chữ mà không cần nhập key DeepSeek riêng (hạn mức dùng chung với Voice Studio). Các bước AI cần xem ảnh vẫn cần key riêng.",
+    "Lưu ý: Để sửa video trên YouTube, kênh cần cấp thêm quyền: vào Cài đặt → huỷ kết nối kênh rồi kết nối lại.",
+    "Sửa: Một số thông báo lỗi hiện sai định dạng."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.8.0/KarenCreatorStudio-1.8.0-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.0/KarenCreatorStudio-1.9.0-update.zip",
   "mirrors": [],
-  "sha256": "2343aab5897d3858d2a4e963949403b305da1b06df079255384ccc22ba39f1a0",
-  "size": 47797982,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.8.0/KarenCreatorStudio-1.8.0.zip",
-  "sig": "A9YJxTpki8ySR9nFTY8H_7H2BWH5ej9-0jSIBOO5T__SN8Sv__mIGS3jHkxoNNPL7q7O4MQvqkJuB3W-cfwHBA"
+  "sha256": "d8b1c4b4f78953132790251df76f1621d7b185b568080bb67f7b8eedc92b10cb",
+  "size": 47964133,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.0/KarenCreatorStudio-1.9.0.zip",
+  "sig": "SRXNN6tsapElU62cDGnr6EGnBiKhRiGYZ-Le7bd7crjxofCkAS_3fw1UZurg4gBiXR3_Fx-3RBL3VsMq9wy3Cw"
 }
