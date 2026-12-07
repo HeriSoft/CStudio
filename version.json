@@ -1,21 +1,17 @@
 {
-  "version": "1.9.0",
-  "date": "2026-12-07",
-  "title": "Karen AI, Bác sĩ video cũ, Phụ đề & lồng tiếng đa ngôn ngữ",
+  "version": "1.9.1",
+  "date": "2026-12-08",
+  "title": "AI viết đúng ngôn ngữ của kênh",
   "notes": [
-    "Mới: 🌍 Đa ngôn ngữ: app nhận dạng lời nói trong video (qua Voice Studio), AI dịch sang Việt / Anh / Nhật / Hàn / Trung và xuất phụ đề .srt cho từng ngôn ngữ. Bản Free: 1 ngôn ngữ mỗi lần.",
-    "Mới: 🎙 Lồng tiếng (Pro): Voice Studio đọc lời dịch đúng mốc thời gian từng câu, trộn với tiếng gốc vặn nhỏ → video mới + file giọng .m4a để thêm bản âm thanh trên YouTube. Tiếng nước ngoài nên dùng giọng clone.",
-    "Mới: Tải phụ đề vào video đã đăng và dịch tiêu đề + mô tả cho người xem nước ngoài (Pro).",
-    "Mới: 🩺 Bác sĩ video cũ: khám các video đã đăng (lượt xem, thời gian xem, CTR, chỗ người xem bỏ đi, SEO) và chấm điểm; bản Pro có AI chẩn đoán từng video và đề xuất tiêu đề / mô tả / tags mới, áp dụng thẳng lên YouTube.",
-    "Mới: Sửa hàng loạt (Pro): tìm & thay trong mô tả, thêm/bớt tag, thêm chữ vào tiêu đề cho nhiều video cùng lúc — có xem trước và hoàn tác.",
-    "Mới: ✨ Karen AI (Pro): bản Pro dùng được các tính năng AI viết chữ mà không cần nhập key DeepSeek riêng (hạn mức dùng chung với Voice Studio). Các bước AI cần xem ảnh vẫn cần key riêng.",
-    "Lưu ý: Để sửa video trên YouTube, kênh cần cấp thêm quyền: vào Cài đặt → huỷ kết nối kênh rồi kết nối lại.",
-    "Sửa: Một số thông báo lỗi hiện sai định dạng."
+    "Sửa: Kênh tiếng Anh / Nhật / Hàn… bị AI đề xuất tiêu đề, mô tả, tags bằng tiếng Việt. Nay mọi nội dung đưa lên YouTube hoặc vào video (tiêu đề, mô tả, tags, hashtag, chữ thumbnail, lời bình, phụ đề, tên chương, từ khoá) viết theo ngôn ngữ khán giả của kênh; phần giải thích, lời khuyên cho bạn vẫn tiếng Việt.",
+    "Mới: Cài đặt → Kênh YouTube: chọn ngôn ngữ nội dung cho từng kênh (mặc định tự nhận từ tiêu đề video). Hỗ trợ 13 ngôn ngữ.",
+    "Mới: Gói SEO có ô “Ngôn ngữ khán giả”; AI viết lời theo cảnh có ô “Ngôn ngữ lời bình” (đọc tiếng nước ngoài nên dùng giọng clone).",
+    "Sửa: AI dựng, tìm Shorts viết chữ theo ngôn ngữ lời nói trong video; Story đọc đúng ngôn ngữ của kịch bản; phụ đề tiếng Nhật / Trung không còn dấu cách thừa."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.0/KarenCreatorStudio-1.9.0-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.1/KarenCreatorStudio-1.9.1-update.zip",
   "mirrors": [],
-  "sha256": "d8b1c4b4f78953132790251df76f1621d7b185b568080bb67f7b8eedc92b10cb",
-  "size": 47964133,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.0/KarenCreatorStudio-1.9.0.zip",
-  "sig": "SRXNN6tsapElU62cDGnr6EGnBiKhRiGYZ-Le7bd7crjxofCkAS_3fw1UZurg4gBiXR3_Fx-3RBL3VsMq9wy3Cw"
+  "sha256": "320f3ed6ea50829a18b94fdd880eaac6da0f51e76d6aa2c4c82933b1176fa8dc",
+  "size": 48000031,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.1/KarenCreatorStudio-1.9.1.zip",
+  "sig": "YqFgwmylX2h9d9ldT8nGoqyOf-03lX6W0ei8h5aDL96oJs4Lf6Xn1D6UKZO7YPiOnoqf0xJhA_GLmdX4F8c6Dw"
 }
