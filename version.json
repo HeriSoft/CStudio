@@ -1,17 +1,16 @@
 {
-  "version": "1.9.1",
+  "version": "1.10.0",
   "date": "2026-12-08",
-  "title": "AI viết đúng ngôn ngữ của kênh",
+  "title": "Plugin tự viết",
   "notes": [
-    "Sửa: Kênh tiếng Anh / Nhật / Hàn… bị AI đề xuất tiêu đề, mô tả, tags bằng tiếng Việt. Nay mọi nội dung đưa lên YouTube hoặc vào video (tiêu đề, mô tả, tags, hashtag, chữ thumbnail, lời bình, phụ đề, tên chương, từ khoá) viết theo ngôn ngữ khán giả của kênh; phần giải thích, lời khuyên cho bạn vẫn tiếng Việt.",
-    "Mới: Cài đặt → Kênh YouTube: chọn ngôn ngữ nội dung cho từng kênh (mặc định tự nhận từ tiêu đề video). Hỗ trợ 13 ngôn ngữ.",
-    "Mới: Gói SEO có ô “Ngôn ngữ khán giả”; AI viết lời theo cảnh có ô “Ngôn ngữ lời bình” (đọc tiếng nước ngoài nên dùng giọng clone).",
-    "Sửa: AI dựng, tìm Shorts viết chữ theo ngôn ngữ lời nói trong video; Story đọc đúng ngôn ngữ của kịch bản; phụ đề tiếng Nhật / Trung không còn dấu cách thừa."
+    "Mới: 🧩 Plugin (Pro): tự viết công cụ Python riêng (thư mục có plugin.json + main.py), app tự vẽ form nhập và hiện kết quả (chữ, danh sách link, bảng, file). Có nút “Tạo plugin mẫu” để xem cách viết.",
+    "Mới: Plugin chạy ở tiến trình riêng, tách khỏi app: không đụng được key, bản quyền hay dữ liệu đang mở. Chỉ nạp plugin bạn tự viết hoặc tin tưởng.",
+    "Mới: Plugin nhận sẵn thông tin kênh đang chọn và ngôn ngữ nội dung của kênh; bật / tắt từng plugin trong trang Plugin."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.1/KarenCreatorStudio-1.9.1-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.10.0/KarenCreatorStudio-1.10.0-update.zip",
   "mirrors": [],
-  "sha256": "320f3ed6ea50829a18b94fdd880eaac6da0f51e76d6aa2c4c82933b1176fa8dc",
-  "size": 48000031,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.9.1/KarenCreatorStudio-1.9.1.zip",
-  "sig": "YqFgwmylX2h9d9ldT8nGoqyOf-03lX6W0ei8h5aDL96oJs4Lf6Xn1D6UKZO7YPiOnoqf0xJhA_GLmdX4F8c6Dw"
+  "sha256": "ab4636d94fcc6b1971cd8be187cf792a28458f8b7cb38f9a5d45e5b2fe902915",
+  "size": 48058260,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.10.0/KarenCreatorStudio-1.10.0.zip",
+  "sig": "ABN3ELyVJcB2rf1xX5lULSWpa2bK1o67q4F_vucD-MGDJui4G0U7o4kLVC3JOMUOG73F_cvLlVuoLCFdOLJ3CQ"
 }
