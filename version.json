@@ -1,16 +1,15 @@
 {
-  "version": "1.11.1",
+  "version": "1.11.2",
   "date": "2026-12-10",
-  "title": "Kịch bản không còn tự bịa nội dung phim",
+  "title": "Kế hoạch 30 ngày không tự bịa tên phim",
   "notes": [
-    "Sửa: AI viết kịch bản recap / review phim, truyện, game, sản phẩm, tin tức không còn tự nghĩ ra tình tiết: nay cần dán Nội dung nguồn (tóm tắt, phụ đề .srt / .vtt, ghi chú), AI chỉ kể lại những gì có trong đó.",
-    "Mới: Kịch bản: ô Nội dung nguồn + nút mở file .srt / .vtt / .txt; tuỳ chọn “Chỉ cần khung kịch bản” để AI chừa chỗ trống [điền: …] khi chưa có nguồn; thêm kiểu Recap.",
-    "Mới: Tìm ngách: ghi rõ ngách nào cần có sẵn tư liệu (phim, game, sản phẩm…) và mức rủi ro bản quyền."
+    "Sửa: Kế hoạch 30 ngày cho kênh recap / review không còn tự nghĩ ra tên phim, sản phẩm và tình tiết: nay cần liệt kê tư liệu bạn có (mỗi dòng một phim / sản phẩm), AI chỉ lên kế hoạch quanh đúng danh sách đó; hoặc chọn “Chỉ lập khung” để AI dùng chỗ trống [Tên phim].",
+    "Sửa: Tìm ngách, Đang thịnh hành, Video bùng nổ: tiêu đề gợi ý cho ngách recap / review dùng chỗ trống [Tên phim] thay vì tên tự đặt."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.1/KarenCreatorStudio-1.11.1-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.2/KarenCreatorStudio-1.11.2-update.zip",
   "mirrors": [],
-  "sha256": "e735bd7aa35f8dc0160f98c49b51a684150d35415449f70e329b3d46008aabbf",
-  "size": 48182562,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.1/KarenCreatorStudio-1.11.1.zip",
-  "sig": "5DaDtzekt3FVcrtJ58fyhiuCHR6WDi_qXeAE85VIshEODw3IEQv_P1diiu9gaPiN2UbN1SKwTtvRS1OE8bJOCQ"
+  "sha256": "0ded2a59fff846ca76b9e1d6a55c1840647ee76195880057bf545994ea2b7e18",
+  "size": 48185048,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.2/KarenCreatorStudio-1.11.2.zip",
+  "sig": "6cd_K2Oo3znQiY7nLDeUB0SdaHFQjJ9mFO5xVBx8VGzK2EspVcjV3tGBj89jrlFa-AejEK7NLG3PznXrJ3W_Ag"
 }
