@@ -1,19 +1,16 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "date": "2026-12-10",
-  "title": "Tìm ý tưởng cho người chưa biết làm gì",
+  "title": "Kịch bản không còn tự bịa nội dung phim",
   "notes": [
-    "Mới: 🧭 Trang Tìm ý tưởng: kể sở thích, kỹ năng, có lộ mặt không, thời gian mỗi tuần → AI đề xuất 6 ngách, app tra số liệu YouTube thật và chấm điểm từng ngách như Research (tính 1 lượt research).",
-    "Mới: 📈 Đang thịnh hành: bảng video thịnh hành theo quốc gia và thể loại, lọc Shorts / video dài / kênh nhỏ; AI rút kiểu nội dung đang chạy và gợi ý ý tưởng cho kênh nhỏ.",
-    "Mới: 🔥 Video bùng nổ: tìm video của kênh nhỏ có lượt xem gấp 3 lần trở lên số sub; AI giải thích vì sao và gợi ý ý tưởng dùng lại công thức. Bảng đối thủ trong Research cũng gắn nhãn 🔥.",
-    "Mới: 👀 Theo dõi đối thủ: dán link kênh, app tự kiểm tra mỗi ngày và báo khi họ có video vượt trội (Free: 3 kênh, Pro: không giới hạn).",
-    "Mới: 🗓 Kế hoạch 30 ngày: AI lập danh sách video 4 tuần từ research / ngách, đưa vào Lịch đăng thành video nháp có ngày dự kiến.",
-    "Mới: 📝 AI viết kịch bản: hook, từng phần (lời đọc, gợi ý hình, chữ trên màn hình), CTA; bấm “Dùng cho Story” để dựng video bằng ảnh + giọng đọc."
+    "Sửa: AI viết kịch bản recap / review phim, truyện, game, sản phẩm, tin tức không còn tự nghĩ ra tình tiết: nay cần dán Nội dung nguồn (tóm tắt, phụ đề .srt / .vtt, ghi chú), AI chỉ kể lại những gì có trong đó.",
+    "Mới: Kịch bản: ô Nội dung nguồn + nút mở file .srt / .vtt / .txt; tuỳ chọn “Chỉ cần khung kịch bản” để AI chừa chỗ trống [điền: …] khi chưa có nguồn; thêm kiểu Recap.",
+    "Mới: Tìm ngách: ghi rõ ngách nào cần có sẵn tư liệu (phim, game, sản phẩm…) và mức rủi ro bản quyền."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.0/KarenCreatorStudio-1.11.0-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.1/KarenCreatorStudio-1.11.1-update.zip",
   "mirrors": [],
-  "sha256": "ac21225989266a59ec2a19c79f475180a74307fcf09a66453ea6fb5ebc1fbf54",
-  "size": 48175260,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.0/KarenCreatorStudio-1.11.0.zip",
-  "sig": "YZctAIMXTeHpeGuC8PCy4c5keW-eOyja90OhFe2xb7fJTp0G2fge761PsrZpRFm0uZVOZt1IrUlypUMqZvd2Aw"
+  "sha256": "e735bd7aa35f8dc0160f98c49b51a684150d35415449f70e329b3d46008aabbf",
+  "size": 48182562,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.1/KarenCreatorStudio-1.11.1.zip",
+  "sig": "5DaDtzekt3FVcrtJ58fyhiuCHR6WDi_qXeAE85VIshEODw3IEQv_P1diiu9gaPiN2UbN1SKwTtvRS1OE8bJOCQ"
 }
