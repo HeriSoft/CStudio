@@ -1,15 +1,16 @@
 {
-  "version": "1.11.2",
-  "date": "2026-12-10",
-  "title": "Kế hoạch 30 ngày không tự bịa tên phim",
+  "version": "1.11.3",
+  "date": "2026-12-11",
+  "title": "Kế hoạch recap: 1 phim = 1 video",
   "notes": [
-    "Sửa: Kế hoạch 30 ngày cho kênh recap / review không còn tự nghĩ ra tên phim, sản phẩm và tình tiết: nay cần liệt kê tư liệu bạn có (mỗi dòng một phim / sản phẩm), AI chỉ lên kế hoạch quanh đúng danh sách đó; hoặc chọn “Chỉ lập khung” để AI dùng chỗ trống [Tên phim].",
-    "Sửa: Tìm ngách, Đang thịnh hành, Video bùng nổ: tiêu đề gợi ý cho ngách recap / review dùng chỗ trống [Tên phim] thay vì tên tự đặt."
+    "Sửa: Kế hoạch 30 ngày không còn chẻ một phim thành nhiều phần nhỏ: recap trọn bộ = 1 video dài + 2–3 Shorts cắt từ video đó, rồi chuyển sang phim khác. Chỉ chia phần khi phim đang chiếu, dài từ 50 tập, hoặc bạn chọn “Cách recap: Theo tập”.",
+    "Sửa: Tư liệu ít hơn số video: các tuần sau là phim gợi ý tương tự (gắn nhãn “Gợi ý”, nhớ kiểm tra lại) thay vì kéo một phim ra cả tháng.",
+    "Sửa: Ô “Ngôn ngữ khán giả” của Kế hoạch 30 ngày mặc định theo kênh và nhớ lựa chọn lần trước của từng kênh, không còn luôn là tiếng Việt."
   ],
-  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.2/KarenCreatorStudio-1.11.2-update.zip",
+  "url": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.3/KarenCreatorStudio-1.11.3-update.zip",
   "mirrors": [],
-  "sha256": "0ded2a59fff846ca76b9e1d6a55c1840647ee76195880057bf545994ea2b7e18",
-  "size": 48185048,
-  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.2/KarenCreatorStudio-1.11.2.zip",
-  "sig": "6cd_K2Oo3znQiY7nLDeUB0SdaHFQjJ9mFO5xVBx8VGzK2EspVcjV3tGBj89jrlFa-AejEK7NLG3PznXrJ3W_Ag"
+  "sha256": "180b1e9174e8d15f7dff2e4fc27a3d0a843c00a9b530cc15de6e27ba55dc1818",
+  "size": 48200180,
+  "full": "https://github.com/HeriSoft/CStudio/releases/download/v1.11.3/KarenCreatorStudio-1.11.3.zip",
+  "sig": "0VxR-xmG-hYpzchtA7of3jOclZEmKnCFJR7xMua1mQ2z5ORlKacT8GBhxuncaRBxKIg4OKry7lmfqMXh0WOpAw"
 }
